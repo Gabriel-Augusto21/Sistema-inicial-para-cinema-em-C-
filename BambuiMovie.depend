@@ -1,0 +1,177 @@
+# depslib dependency file v1.0
+1701626004 source:c:\nicole_aed2\trabalhofinal-aed2-gabriel-nicole\bambuimovie\main.cpp
+	<iostream>
+	<clocale>
+	"bibMenu.h"
+
+1701626184 c:\nicole_aed2\trabalhofinal-aed2-gabriel-nicole\bambuimovie\bibmenu.h
+
+1701625732 source:c:\nicole_aed2\trabalhofinal-aed2-gabriel-nicole\bambuimovie\menu.cpp
+	<iostream>
+	"bibMenu.h"
+
+1701628553 source:c:\nicole_aed2\trabalhofinal-aed2-gabriel-nicole\bambuimovie\filmes.cpp
+	<iostream>
+	"bibFilmes.h"
+
+1701628018 c:\nicole_aed2\trabalhofinal-aed2-gabriel-nicole\bambuimovie\bibfilmes.h
+
+1701629423 source:c:\nicole_aed2\trabalhofinal-aed2-gabriel-nicole\bambuimovie\consumiveis.cpp
+	<iostream>
+	"bibConsumiveis.h"
+
+1701628665 c:\nicole_aed2\trabalhofinal-aed2-gabriel-nicole\bambuimovie\bibconsumiveis.h
+
+1701700376 source:c:\users\usuario\downloads\bambuimovie-20231204t135726z-001\bambuimovie\consumiveis.cpp
+	<iostream>
+	"bibConsumiveis.h"
+
+1701699267 c:\users\usuario\downloads\bambuimovie-20231204t135726z-001\bambuimovie\bibconsumiveis.h
+
+1701785322 source:c:\users\usuario\downloads\bambuimovie-20231204t135726z-001\bambuimovie\filmes.cpp
+	<iostream>
+	"bibFilmes.h"
+
+1701698341 c:\users\usuario\downloads\bambuimovie-20231204t135726z-001\bambuimovie\bibfilmes.h
+
+1701704865 source:c:\users\usuario\downloads\bambuimovie-20231204t135726z-001\bambuimovie\main.cpp
+	<iostream>
+	<clocale>
+	"bibMenu.h"
+	"structs.h"
+	"TADS.h"
+
+1701698341 c:\users\usuario\downloads\bambuimovie-20231204t135726z-001\bambuimovie\bibmenu.h
+
+1701892053 source:c:\users\usuario\downloads\bambuimovie-20231204t135726z-001\bambuimovie\menu.cpp
+	<iostream>
+	"bibMenu.h"
+	"bibFilmes.h"
+	"bibConsumiveis.h"
+	"structs.h"
+	"TADS.h"
+	<stdlib.h>
+	"arvore.h"
+
+1701892126 source:c:\users\usuario\downloads\bambuimovie-20231204t135726z-001\bambuimovie\tads.cpp
+	"structs.h"
+	"TADS.h"
+	<iostream>
+	<cstdlib>
+	"bibConsumiveis.h"
+	"arvore.h"
+
+1701875669 c:\users\usuario\downloads\bambuimovie-20231204t135726z-001\bambuimovie\structs.h
+	<iostream>
+
+1701892347 c:\users\usuario\downloads\bambuimovie-20231204t135726z-001\bambuimovie\tads.h
+
+1701892228 source:c:\users\usuario\downloads\bambuimovie-20231204t135726z-001\bambuimovie\arvore.cpp
+	"structs.h"
+	"arvore.h"
+	<iostream>
+
+1701876445 c:\users\usuario\downloads\bambuimovie-20231204t135726z-001\bambuimovie\arvore.h
+
+1702129779 source:c:\users\usuario\downloads\bambuimovie-v3\bambuimovie\arvore.cpp
+	"structs.h"
+	"arvore.h"
+	<iostream>
+
+1702129045 c:\users\usuario\downloads\bambuimovie-v3\bambuimovie\structs.h
+	<iostream>
+
+1702129424 c:\users\usuario\downloads\bambuimovie-v3\bambuimovie\arvore.h
+
+1702123104 source:c:\users\usuario\downloads\bambuimovie-v3\bambuimovie\consumiveis.cpp
+	<iostream>
+	"bibConsumiveis.h"
+
+1702123104 c:\users\usuario\downloads\bambuimovie-v3\bambuimovie\bibconsumiveis.h
+
+1702130321 source:c:\users\usuario\downloads\bambuimovie-v3\bambuimovie\filmes.cpp
+	<iostream>
+	"bibFilmes.h"
+
+1702123104 c:\users\usuario\downloads\bambuimovie-v3\bambuimovie\bibfilmes.h
+
+1702123104 source:c:\users\usuario\downloads\bambuimovie-v3\bambuimovie\main.cpp
+	<iostream>
+	<clocale>
+	"bibMenu.h"
+	"structs.h"
+	"TADS.h"
+
+1702123104 c:\users\usuario\downloads\bambuimovie-v3\bambuimovie\bibmenu.h
+
+1702129247 c:\users\usuario\downloads\bambuimovie-v3\bambuimovie\tads.h
+
+1702130564 source:c:\users\usuario\downloads\bambuimovie-v3\bambuimovie\menu.cpp
+	<iostream>
+	"bibMenu.h"
+	"bibFilmes.h"
+	"bibConsumiveis.h"
+	"structs.h"
+	"TADS.h"
+	<stdlib.h>
+	"arvore.h"
+
+1702210087 source:c:\users\usuario\downloads\bambuimovie-v3\bambuimovie\tads.cpp
+	"structs.h"
+	"TADS.h"
+	<iostream>
+	<cstdlib>
+	"bibConsumiveis.h"
+	"arvore.h"
+
+1702210368 source:c:\users\usuario\onedrive\documents\engc2023.2\trabfinal-gabriel-nicole\bambuimovie-versãofinal\bambuimovie\arvore.cpp
+	"structs.h"
+	"arvore.h"
+	<iostream>
+
+1702129046 c:\users\usuario\onedrive\documents\engc2023.2\trabfinal-gabriel-nicole\bambuimovie-versãofinal\bambuimovie\structs.h
+	<iostream>
+
+1702129426 c:\users\usuario\onedrive\documents\engc2023.2\trabfinal-gabriel-nicole\bambuimovie-versãofinal\bambuimovie\arvore.h
+
+1702123106 source:c:\users\usuario\onedrive\documents\engc2023.2\trabfinal-gabriel-nicole\bambuimovie-versãofinal\bambuimovie\consumiveis.cpp
+	<iostream>
+	"bibConsumiveis.h"
+
+1702123106 c:\users\usuario\onedrive\documents\engc2023.2\trabfinal-gabriel-nicole\bambuimovie-versãofinal\bambuimovie\bibconsumiveis.h
+
+1702130322 source:c:\users\usuario\onedrive\documents\engc2023.2\trabfinal-gabriel-nicole\bambuimovie-versãofinal\bambuimovie\filmes.cpp
+	<iostream>
+	"bibFilmes.h"
+
+1702123106 c:\users\usuario\onedrive\documents\engc2023.2\trabfinal-gabriel-nicole\bambuimovie-versãofinal\bambuimovie\bibfilmes.h
+
+1702123106 source:c:\users\usuario\onedrive\documents\engc2023.2\trabfinal-gabriel-nicole\bambuimovie-versãofinal\bambuimovie\main.cpp
+	<iostream>
+	<clocale>
+	"bibMenu.h"
+	"structs.h"
+	"TADS.h"
+
+1702123106 c:\users\usuario\onedrive\documents\engc2023.2\trabfinal-gabriel-nicole\bambuimovie-versãofinal\bambuimovie\bibmenu.h
+
+1702129248 c:\users\usuario\onedrive\documents\engc2023.2\trabfinal-gabriel-nicole\bambuimovie-versãofinal\bambuimovie\tads.h
+
+1702210510 source:c:\users\usuario\onedrive\documents\engc2023.2\trabfinal-gabriel-nicole\bambuimovie-versãofinal\bambuimovie\menu.cpp
+	<iostream>
+	"bibMenu.h"
+	"bibFilmes.h"
+	"bibConsumiveis.h"
+	"structs.h"
+	"TADS.h"
+	<stdlib.h>
+	"arvore.h"
+
+1702210088 source:c:\users\usuario\onedrive\documents\engc2023.2\trabfinal-gabriel-nicole\bambuimovie-versãofinal\bambuimovie\tads.cpp
+	"structs.h"
+	"TADS.h"
+	<iostream>
+	<cstdlib>
+	"bibConsumiveis.h"
+	"arvore.h"
+
